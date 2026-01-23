@@ -9,6 +9,7 @@ The goal is to identify **high-risk behaviors and conditions** that lead to fata
 ## 🚦 Objective:
 
 To examine global road accident data using Tableau to understand accident severity patterns, identify the most common causes of accidents, and analyze how external factors such as lighting conditions and driver behavior impact fatal and serious injuries. The project focuses on presenting actionable insights through interactive dashboards and visual storytelling.
+
 ---
 
 ## 📂 Dataset Information
