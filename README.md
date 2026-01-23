@@ -51,23 +51,23 @@ The goal is to identify **high-risk behaviors and conditions** that lead to fata
 
 ---
 
-## 📊 Dashboards Included
-## 📷 Visuals
-Visualizations Included
 
-Severity Distribution
+## 📷 Visuals
+## Visualizations Included
+
+- Severity Distribution
 Shows how accidents are split between fatal, serious, and slight injuries.
 
-Accident Severity Count
+- Accident Severity Count
 Compares the number of accidents by severity level.
 
-Accidents by Cause
+- Accidents by Cause
 Highlights the most common reasons behind road accidents.
 
-Severity vs Light Conditions
+- Severity vs Light Conditions
 Shows how lighting conditions affect accident severity.
 
-Key KPI Cards
+- Key KPI Cards
 Displays total accidents, fatal accident percentage, and the most common accident cause.
 
 ![Accident Severity Overview](https://github.com/Harshad820/global_road_accident_analysis/blob/main/dashboard.png)
