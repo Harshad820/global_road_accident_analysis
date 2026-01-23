@@ -6,6 +6,11 @@ The goal is to identify **high-risk behaviors and conditions** that lead to fata
 
 ---
 
+## 🎮 Objective:
+To analyze global video game sales data using Tableau in order to identify sales trends over time, evaluate platform and genre performance, and understand how pricing and critic scores influence overall sales. This project aims to demonstrate data visualization, KPI creation, and interactive dashboard design for business decision-making.
+
+---
+
 ## 📂 Dataset Information
 - **Filename:** `global_road_accident_clean.xlsx`
 - **Format:** Excel (.xlsx)
