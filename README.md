@@ -3,6 +3,24 @@
 ## 📌 Project Overview
 This project presents an **interactive Tableau dashboard** analyzing **road accident severity, causes, and contributing conditions**.
 The goal is to identify **high-risk behaviors and conditions** that lead to fatal and severe road accidents.
+
+---
+
+## 📂 Dataset Information
+- **Filename:** `global_road_accident_clean.xlsx`
+- **Format:** Excel (.xlsx)
+- **Rows:** 10,000+ (clean & ready for Tableau)
+- **Key Fields:**
+  - Country
+  - Region
+  - Year
+  - Total Accidents
+  - Fatalities
+  - Injuries
+  - Severity Index
+  - Population (if included)
+  - Road Type (if included)
+
 ---
 
 ## 🔑 Key KPIs
@@ -10,6 +28,26 @@ The goal is to identify **high-risk behaviors and conditions** that lead to fata
 - **Severe Accidents (%):** 99%
 - **Fatal Accidents (%):** 85%
 - **Most Common Accident Cause:** No distancing
+
+---
+
+## 🧠 Key Insights
+- A large majority of accidents result in **fatal or severe injuries**.
+- **Driver behavior** (no distancing, careless driving) is the primary contributor.
+- **Lighting conditions** strongly influence accident severity.
+- Preventive measures should prioritize **behavioral enforcement and visibility improvement**.
+
+---
+
+## 🧠 Tableau Skills Demonstrated
+- ✔ KPI Design
+- ✔ Time Series Analysis
+- ✔ Map Visualizations
+- ✔ Parameters & Calculated Fields
+- ✔ Sets & Highlighting
+- ✔ Interactive Dashboards
+- ✔ Storytelling with Data
+
 
 ---
 
@@ -32,45 +70,9 @@ Shows how lighting conditions affect accident severity.
 Key KPI Cards
 Displays total accidents, fatal accident percentage, and the most common accident cause.
 
-![Accident Severity Overview]
----
+![Accident Severity Overview](https://github.com/Harshad820/global_road_accident_analysis/blob/main/dashboard.png)
 
-
-## 🧠 Key Insights
-- A large majority of accidents result in **fatal or severe injuries**.
-- **Driver behavior** (no distancing, careless driving) is the primary contributor.
-- **Lighting conditions** strongly influence accident severity.
-- Preventive measures should prioritize **behavioral enforcement and visibility improvement**.
-
----
-
-## 🧠 Tableau Skills Demonstrated
-- ✔ KPI Design
-- ✔ Time Series Analysis
-- ✔ Map Visualizations
-- ✔ Parameters & Calculated Fields
-- ✔ Sets & Highlighting
-- ✔ Interactive Dashboards
-- ✔ Storytelling with Data
-
----
-
-## 📂 Dataset Information
-- **Filename:** `global_road_accident_clean.xlsx`
-- **Format:** Excel (.xlsx)
-- **Rows:** 10,000+ (clean & ready for Tableau)
-- **Key Fields:**
-  - Country
-  - Region
-  - Year
-  - Total Accidents
-  - Fatalities
-  - Injuries
-  - Severity Index
-  - Population (if included)
-  - Road Type (if included)
-
----
+--- 
 
 ## 🛠 Tools Used
 - Tableau Desktop
